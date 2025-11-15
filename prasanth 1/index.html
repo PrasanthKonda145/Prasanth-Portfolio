@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Unique Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+                <div class="logo">
+                <i class="fas fa-code"></i>
+                <span>Prasanth Konda</span>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="nav-btn active" data-target="home">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </button>
+                <button class="nav-btn" data-target="about">
+                    <i class="fas fa-user"></i>
+                    <span>About</span>
+                </button>
+                <button class="nav-btn" data-target="projects">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Projects</span>
+                </button>
+                <button class="nav-btn" data-target="contact">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <section id="home" class="content-section active">
+                <div class="hero">
+                    <h1>Full Stack Developer</h1>
+                    <p>I create unique digital Websites and Apps with a focus on user interface design, code, and modern web technologies.</p>
+                    <button class="btn">View My Work</button>
+                </div>
+            </section>
+
+            <section id="about" class="content-section">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-grid">
+                        <div>
+                            <h3>My Journey</h3>
+                            <p>I'm a developer with creating digital solutions. My journey started with a curiosity about how websites work, and it has evolved into a career focused on building beautiful, functional applications.</p>
+                            <p>I believe in the power of design and technology to solve real-world problems and create meaningful experiences for users.</p>
+                        </div>
+                        <div>
+                            <h3>My Skills</h3>
+                            <div class="skills">
+                                <span class="skill">HTML/CSS</span>
+                                <span class="skill">JavaScript</span>
+                                <span class="skill">UI/UX Design</span>
+                                <span class="skill">Responsive Design</span>
+                                <span class="skill">Git</span>
+                                <span class="skill">Figma</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="content-section">
+                <h2 class="section-title">My Projects</h2>
+                <div class="projects-content">
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <div class="project-img">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="project-info">
+                                <h3>E-Commerce Platform</h3>
+                                <p>A fully responsive e-commerce website with product filtering, cart functionality, and secure checkout.</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-img">
+                                <i class="fas fa-music"></i>
+                            </div>
+                            <div class="project-info">
+                                <h3>Music Streaming App</h3>
+                                <p>A modern music streaming application with playlist creation, recommendations, and social features.</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-img">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="project-info">
+                                <h3>Analytics Dashboard</h3>
+                                <p>An interactive dashboard for visualizing complex data with customizable charts and reporting tools.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="content-section">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content">
+                    <p>Have a project in mind or want to collaborate? Feel free to reach out!</p>
+                    
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="5" placeholder="Enter your message"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-dribbble"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Portfolio. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
